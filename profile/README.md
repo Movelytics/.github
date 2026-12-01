@@ -29,6 +29,6 @@ We build [PoseTracker](https://www.posetracker.com), a real-time pose estimation
 - Documentation: [docs.posetracker.com](https://docs.posetracker.com)
 - Company: [movelytics.fr](https://www.movelytics.fr)
 
-## Coming next
+## PoseTrackerNet
 
-PoseTrackerNet, our own pose estimation model, with 39 keypoints including the feet, the trunk and the neck. It is in beta, with a public release planned by December 1, 2026: [posetracker.com/model](https://www.posetracker.com/model).
+PoseTrackerNet is our own pose estimation model, released on December 1, 2026: 39 keypoints including the feet, the trunk and the neck, made for the CPU of everyday phones. Model page: https://www.posetracker.com/model - Repository: https://github.com/Movelytics/posetrackernet - Model card: https://huggingface.co/posetracker/posetrackernet
